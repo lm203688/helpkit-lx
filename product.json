@@ -1,0 +1,37 @@
+{
+  "name": "HelpKit",
+  "shortName": "HelpKit",
+  "tagline": "Local FAQ & knowledge base",
+  "description": "Build a customer FAQ and knowledge base locally. Manage entries, search, and draft answers with your own Gemini key. CSV/JSON export, stats. No servers, no accounts, no telemetry.",
+  "theme": "#2563eb",
+  "category": "Productivity",
+  "price": "24",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual entries (up to 50/month) + AI drafting (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
+  "features": ["FAQ / knowledge entry CRUD: question, answer, category, tags", "Instant search across questions, answers, and categories", "AI drafting with your own Gemini key — review before saving", "CSV / JSON export in clean columns (paste into any help center)", "IndexedDB local storage — zero upload", "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Export", "value": "CSV + JSON in clean columns" },
+    { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": { "title": "HelpKit vs hosted support SaaS", "headers": ["HelpKit", "Hosted support SaaS"], "rows": [["$24 once", "$29+/mo subscriptions"], ["100% local knowledge base", "Cloud + hosted chatbot required"], ["Content only (no hosting lock-in)", "Hosted bot required"]] },
+  "faq": [
+    { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
+    { "q": "Does it use AI?", "a": "Yes — AI drafting with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "Is there a free version?", "a": "Yes — manual entries (up to 50/month) and AI drafting (up to 20/month) are free. Pro removes the limits." },
+    { "q": "What does Pro cost?", "a": "$24 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + local knowledge base + output you paste into any system.",
+  "keywords": ["faq", "knowledge base", "help center", "customer support", "local", "offline", "privacy", "ai faq"],
+  "jsonldType": "SoftwareApplication",
+  "social": "HelpKit: build a customer FAQ locally with AI drafting, $24 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "GigPipeline — Freelance Client CRM (Notion template)", "desc": "Client-management template for the same small-business audience.", "url": "" }
+  ]
+}
