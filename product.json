@@ -11,7 +11,14 @@
   "iconShape": "doc",
   "free": { "text": "Manual entries (up to 50/month) + AI drafting (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
   "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
-  "features": ["FAQ / knowledge entry CRUD: question, answer, category, tags", "Instant search across questions, answers, and categories", "AI drafting with your own Gemini key — review before saving", "CSV / JSON export in clean columns (paste into any help center)", "IndexedDB local storage — zero upload", "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"],
+  "features": [
+    "FAQ / knowledge entry CRUD: question, answer, category, tags",
+    "Instant search across questions, answers, and categories",
+    "AI drafting with your own Gemini key — review before saving",
+    "CSV / JSON export in clean columns (paste into any help center)",
+    "IndexedDB local storage — zero upload",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
   "facts": [
     { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
     { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
@@ -19,7 +26,15 @@
     { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
     { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
   ],
-  "comparison": { "title": "HelpKit vs hosted support SaaS", "headers": ["HelpKit", "Hosted support SaaS"], "rows": [["$24 once", "$29+/mo subscriptions"], ["100% local knowledge base", "Cloud + hosted chatbot required"], ["Content only (no hosting lock-in)", "Hosted bot required"]] },
+  "comparison": {
+    "title": "HelpKit vs hosted support SaaS",
+    "headers": ["HelpKit", "Hosted support SaaS"],
+    "rows": [
+      ["$24 once", "$29+/mo subscriptions"],
+      ["100% local knowledge base", "Cloud + hosted chatbot required"],
+      ["Content only (no hosting lock-in)", "Hosted bot required"]
+    ]
+  },
   "faq": [
     { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
     { "q": "Does it use AI?", "a": "Yes — AI drafting with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
