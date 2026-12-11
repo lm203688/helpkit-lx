@@ -1,6 +1,15 @@
 {
   "name": "HelpKit",
-  "modules": ["db", "stats", "csv-export", "gemini-extract", "settings", "limit", "faq"],
+  "modules": [
+    "pro",
+    "db",
+    "stats",
+    "csv-export",
+    "gemini-extract",
+    "settings",
+    "limit",
+    "faq"
+  ],
   "primaryTab": "faq",
   "modulesCfg": {
     "db": {
@@ -12,8 +21,14 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "category", "keyPath": "category" },
-            { "name": "source", "keyPath": "source" }
+            {
+              "name": "category",
+              "keyPath": "category"
+            },
+            {
+              "name": "source",
+              "keyPath": "source"
+            }
           ]
         }
       ]
@@ -21,11 +36,22 @@
     "stats": {
       "source": "faqs",
       "metrics": [
-        { "key": "count", "label": "Entries", "op": "count" }
+        {
+          "key": "count",
+          "label": "Entries",
+          "op": "count"
+        }
       ]
     },
     "csv-export": {
-      "columns": ["question", "answer", "category", "tags", "source", "createdAt"],
+      "columns": [
+        "question",
+        "answer",
+        "category",
+        "tags",
+        "source",
+        "createdAt"
+      ],
       "source": "faqs",
       "fileName": "faq-entries.csv",
       "jsonFileName": "faq-entries.json"
@@ -33,16 +59,34 @@
     "settings": {
       "storageKey": "helpkit_ai_key",
       "providers": [
-        { "id": "gemini", "label": "Gemini", "supported": true },
-        { "id": "openai", "label": "OpenAI", "supported": false },
-        { "id": "anthropic", "label": "Anthropic", "supported": false }
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
       ]
     },
-    "limit": { "prefix": "helpkit_ai_", "max": 20 }
+    "limit": {
+      "prefix": "helpkit_ai_",
+      "max": 20
+    }
   },
   "ai": {
     "prompt": "You are a customer-support writer. Given pasted support content, write one FAQ entry. Respond with JSON only: {\"question\": string, \"answer\": string, \"category\": string|null}. Use null when a field is unknown. Do not invent values. JSON only.",
-    "required": ["question", "answer"],
+    "required": [
+      "question",
+      "answer"
+    ],
     "mock": {
       "question": "How do returns work?",
       "answer": "Items can be returned within 30 days in original condition. Start a return from your order page.",
@@ -53,5 +97,8 @@
     "name": "HelpKit",
     "body": "<p>HelpKit is a local FAQ and knowledge-base tool. Manage entries, search instantly, draft answers with AI (your own key), and export CSV/JSON to paste into any help center. No servers, no accounts, no telemetry — all data stays on your device.</p><h3>AI</h3><p>AI drafting uses a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows up to 50 manual entries and 20 AI generations per month (soft limit). Pro removes the limits.</p>"
   },
-  "vendorFsrs": false
+  "vendorFsrs": false,
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9h8ndqm3v8nbw88xd004jr5",
+  "proKey": "helpkit",
+  "proPrice": "$24"
 }
